@@ -46,7 +46,7 @@ window.FRIEND_SITES = [
         name: "範例友站",
         url: "https://example.com/",
         description: "這是一個範例卡片，換成你朋友的網站資料就可以了(我保留他因為方便複製:>)。",
-        avatar: "friends/example-avatar.svg",
+        avatar: "friends/example-avatar.svg"
     },
     {
         name: "沒有圖片的友站",
